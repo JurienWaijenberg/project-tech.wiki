@@ -1,8 +1,8 @@
-#Welcome to the project-tech wiki!
+Welcome to the project-tech wiki!
 
 
-##Week 2 | Project tech les 2
-###Voorbeelden Readme
+Week 2 | Project tech les 2
+Voorbeelden Readme
 
 https://github.com/0hq/WebGPT
 https://github.com/github/codespaces-react
